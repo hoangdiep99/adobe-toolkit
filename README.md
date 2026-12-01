@@ -1,5 +1,7 @@
 # 🛠️ Adobe Toolkit v0.5.0 — Chẩn đoán, Sửa lỗi Đăng nhập & Dọn sạch Dấu vết Adobe
 
+> 🌐 **Trang web giới thiệu & tải nhanh (Dễ chia sẻ):** **[https://hoangdiep99.github.io/adobe-toolkit/](https://hoangdiep99.github.io/adobe-toolkit/)**
+
 [![Phiên bản mới nhất](https://img.shields.io/github/v/release/hoangdiep99/adobe-toolkit?label=Phi%C3%AAn%20b%E1%BA%A3n&color=2563eb&style=for-the-badge&logo=github)](https://github.com/hoangdiep99/adobe-toolkit/releases/latest)
 [![Tổng lượt tải](https://img.shields.io/github/downloads/hoangdiep99/adobe-toolkit/total?label=T%E1%BB%95ng%20l%C6%B0%E1%BB%A3t%20t%E1%BA%A3i&color=16a34a&style=for-the-badge&logo=windows)](https://github.com/hoangdiep99/adobe-toolkit/releases)
 [![Lượt tải bản mới nhất](https://img.shields.io/github/downloads/hoangdiep99/adobe-toolkit/latest/total?label=L%C6%B0%E1%BB%A3t%20t%E1%BA%A3i%20b%E1%BA%A3n%20m%E1%BB%9Bi%20nh%E1%BA%A5t&color=ea580c&style=for-the-badge)](https://github.com/hoangdiep99/adobe-toolkit/releases/latest)
